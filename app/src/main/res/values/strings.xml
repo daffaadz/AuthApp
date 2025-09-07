@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AuthApp</string>
+    <string name="register_title">Register</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="password">Password</string>
+    <string name="agree_box">By checking this box you agree to our Terms and Conditions.</string>
+    <string name="login_title">Login</string>
+    <string name="home_title">Homepage</string>
+</resources>
